@@ -83,7 +83,7 @@
 						<li><a href="#unete" class="scroll">Únete</a></li>
 						<li><a href="#faq" class="scroll">FAQ</a></li>
 						<li><a href="#comunas" class="scroll">Cobertura</a></li>
-						<li><a href="contacts.html" class="scroll">Contacto</a></li>
+						<li><a  class="scroll">Contacto</a></li>
 
 					</ul>
 				    </nav>
@@ -185,7 +185,7 @@
 				<li><a href="#unete" class="scroll">Únete</a></li>
 				<li><a href="#faq" class="scroll">FAQ</a></li>
 				<li><a href="#comunas" class="scroll">Cobertura</a></li>
-				<li><a href="contacts.html" class="scroll">Contacto</a></li>
+				<li><a  class="scroll">Contacto</a></li>
                 </ul>
 
           <a href="JavaScript:void(0)" id="res-cross"></a>
@@ -460,17 +460,28 @@
 	</div>
 	</section>
 
-	<section id="faq" class="faq-section gap">
-	<div class="container">
-		<div class="text-center mb-5" data-aos="fade-up" data-aos-delay="100" data-aos-duration="300">
-		<h2 class="fw-bold">Preguntas Frecuentes</h2>
-		<p class="text-muted">
-			Todo lo que necesitas saber para formar parte de <strong>Ecobikes</strong>, ya sea como <em>biker</em>,
-			comercio aliado o usuario que confía en la movilidad verde.
-		</p>
-		</div>
+<section id="faq" class="faq-section gap">
+  <div class="container">
+    <div class="text-center mb-5" data-aos="fade-up" data-aos-delay="100" data-aos-duration="300">
+      <h2 class="fw-bold">Preguntas Frecuentes</h2>
+      <p class="text-muted">
+        Todo lo que necesitas saber para formar parte de <strong>Ecobikes</strong>, ya sea como <em>biker</em>,
+        comercio aliado o usuario que confía en la movilidad verde.
+      </p>
+    </div>
 
-		<!-- Tabs -->
+    <div class="row align-items-start">
+      <!-- 🖼️ Columna izquierda con imagen -->
+      <div class="col-lg-5 mb-4 mb-lg-0 text-center">
+        <div class="faq-image-wrapper">
+          <img id="faqImage" src="assets/img/biker.png" alt="Biker Ecobikes" class="">
+        </div>
+      </div>
+
+      <!-- 📋 Columna derecha con tabs -->
+      <div class="col-lg-7">
+  
+				<!-- Tabs -->
 		<ul class="nav nav-pills justify-content-center mb-4" id="faq-tabs" role="tablist">
 		<li class="nav-item" role="presentation">
 			<button class="nav-link active" id="bikers-tab" data-bs-toggle="pill" data-bs-target="#bikers" type="button" role="tab">
@@ -633,16 +644,46 @@
 			</div>
 		</div>
 		</div>
+      </div>
+    </div>
+  </div>
+</section>
 
-		<!-- CTA final -->
-	<!--  <div class="text-center mt-5" data-aos="fade-up" data-aos-delay="200" data-aos-duration="400">
-		<p class="mb-3 text-muted">¿Tienes más dudas o quieres unirte a Ecobikes?</p>
-		<a href="https://wa.me/51900000000" class="button button-2">
-			<i class="fa-brands fa-whatsapp me-2"></i>Contáctanos por WhatsApp
-		</a>
-		</div> -->
-	</div>
-	</section>
+<script>
+  // 🖼️ Cambio dinámico de imagen según el tab activo
+  const faqImage = document.getElementById("faqImage");
+  const tabButtons = document.querySelectorAll("#faq-tabs button");
+
+  tabButtons.forEach(btn => {
+    btn.addEventListener("shown.bs.tab", (event) => {
+      const targetId = event.target.id;
+      switch (targetId) {
+        case "bikers-tab":
+          faqImage.src = "assets/img/faq-biker.jpg";
+          faqImage.alt = "Biker Ecobikes";
+          break;
+        case "business-tab":
+          faqImage.src = "assets/img/faq-business.jpg";
+          faqImage.alt = "Comercios aliados Ecobikes";
+          break;
+        case "users-tab":
+          faqImage.src = "assets/img/faq-users.jpg";
+          faqImage.alt = "Usuarios Ecobikes";
+          break;
+      }
+    });
+  });
+</script>
+
+<style>
+  .faq-image-wrapper img {
+    transition: opacity 0.4s ease-in-out, transform 0.4s ease-in-out;
+  }
+  .faq-image-wrapper img.fade {
+    opacity: 0.4;
+    transform: scale(0.98);
+  }
+</style>
 
 <!-- subscribe-section -->
 	<section class="subscribe-section gap" style="background:#fcfcfc">
@@ -740,9 +781,12 @@
 			</div>
 		</div>
 	</footer>
+	
 	<a href="https://wa.me/56976685555" class="whatsapp-float" target="_blank">
   <i class="fa-brands fa-whatsapp"></i>
 </a>
+<script src="assets/js/ecobikes.js"></script>
+
 
 <style>
 .whatsapp-float {
@@ -784,19 +828,69 @@
   <script src="../../bslthms-advanced-btns/assets/script.js"></script>
   <!-- bslthemes.com buttons assets end -->
 
-  <script>
+<script>
+	
+  // Scroll suave
   document.querySelectorAll('a.scroll').forEach(anchor => {
-    anchor.addEventListener('click', function(e) {
+    anchor.addEventListener('click', function (e) {
       e.preventDefault();
       const target = document.querySelector(this.getAttribute('href'));
       if (target) {
         window.scrollTo({
-          top: target.offsetTop - 80, // ajusta si tienes header fijo
+          top: target.offsetTop - 80,
           behavior: 'smooth'
         });
       }
     });
+
+  // 🖼️ Cambio dinámico de imagen según el tab activo
+  const faqImage = document.getElementById("faqImage");
+  const tabButtons = document.querySelectorAll("#faq-tabs button");
+
+  tabButtons.forEach(btn => {
+    btn.addEventListener("shown.bs.tab", (event) => {
+      const targetId = event.target.id;
+      switch (targetId) {
+        case "bikers-tab":
+          faqImage.src = "assets/img/biker.png";
+          faqImage.alt = "Biker Ecobikes";
+          break;
+        case "business-tab":
+          faqImage.src = "assets/img/comercios.png";
+          faqImage.alt = "Comercios aliados Ecobikes";
+          break;
+        case "users-tab":
+          faqImage.src = "assets/img/users.png";
+          faqImage.alt = "Usuarios Ecobikes";
+          break;
+      }
+    });
   });
+
+  });
+
+ 
 </script>
 
-</body>
+<style>
+.faq-image-wrapper {
+  width: 100%;
+  min-height: 350px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.faq-image-wrapper img {
+  width: 100%;
+  max-width: 420px; /* puedes ajustar según diseño */
+  height: auto;
+  border-radius: 12px;
+  object-fit: cover;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+}
+
+
+
+</style></body>
