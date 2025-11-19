@@ -3412,3 +3412,75 @@ li.menu-item-has-children.active {
     height: 100%;
     position: fixed;
 }
+
+.join-card {
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.join-card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 0 40px rgba(0, 255, 100, 0.2);
+}
+
+.join-overlay {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  background: rgba(0, 0, 0, .55);
+  backdrop-filter: blur(4px);
+}
+
+/* --- Ajustes de la sección Únete en móvil --- */
+@media (max-width: 768px) {
+
+  /* Título */
+  #unete h2 {
+    font-size: 1.7rem !important;
+    margin-bottom: 0.8rem !important;
+  }
+
+  /* Subtítulo */
+  #unete p.text-center {
+    font-size: 0.95rem !important;
+    line-height: 1.4rem !important;
+    padding: 0 10px;
+    margin-bottom: 1.8rem !important;
+  }
+
+  /* Imagen */
+  .join-card img {
+    height: 220px !important;
+    object-fit: cover;
+  }
+
+  /* Overlay */
+  .join-overlay {
+    padding: 1.2rem 1rem !important;
+    bottom: 0 !important;
+  }
+
+  /* Títulos dentro del card */
+  .join-overlay h3 {
+    font-size: 1.2rem !important;
+    margin-bottom: 0.6rem !important;
+  }
+
+  /* Texto */
+  .join-overlay p {
+    font-size: 0.85rem !important;
+    line-height: 1.3rem !important;
+    margin-bottom: 0.9rem !important;
+  }
+
+  /* Botón */
+  .join-overlay .btn {
+    font-size: 0.85rem !important;
+    padding: 0.5rem 1.4rem !important;
+  }
+
+  /* Contenedor de cards */
+  #unete .row.g-4 {
+    row-gap: 1.8rem;
+  }
+}
+

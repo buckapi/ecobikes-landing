@@ -33,10 +33,11 @@
   <link rel="stylesheet" href="assets/css/responsive.css">
 	<!-- color -->
   <link rel="stylesheet" href="assets/css/color.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
 
 	<!-- Font Awesome 5 -->
-	<script src="https://kit.fontawesome.com/27a041baf1.js" crossorigin="anonymous"></script>
+<!-- 	<script src="https://kit.fontawesome.com/27a041baf1.js" crossorigin="anonymous"></script> -->
 </head>
 <body class="menu-layer">
 
@@ -65,8 +66,8 @@
 						
 						</a>
 						<div class="extras bag">
-	           				<a href="javascript:void(0)" class="menu-btn">
-		                       <i class="fa-solid fa-bag-shopping"></i>
+	           				<a href="#modalBiker" class="menu-btn" data-bs-toggle="modal" data-bs-target="#modalBiker">
+		                       <i class="fa-solid fa-user"></i>
 		                   </a>
 		                   <div class="bar-menu">
 		                   	<i class="fa-solid fa-bars"></i>
@@ -89,88 +90,11 @@
 				    </nav>
 				</div>
 				<div class="col-lg-3">
-					<div class="extras bag">
-<!--            <a href="javascript:void(0)" id="desktop-menu" class="menu-btn">
-
-							<i class="fa-solid fa-bag-shopping"></i></a>
- -->						 <a  class="button button-2">Solicitar</a>
+					<div class="extras ">
+					<a href="#modalBiker" data-bs-toggle="modal" data-bs-target="#modalBiker" class="button button-2"><i class="fa fa-bicycle"  style="color: #fff;"></i> Únete ahora</a>
 					</div>
 				</div>
-			<!--  <div class="menu-wrap">
-               <div class="menu-inner ps ps--active-x ps--active-y">
-                 <span class="menu-cls-btn"><i class="cls-leftright"></i><i class="cls-rightleft"></i></span>
-                 <div class="checkout-order">
-						<div class="title-checkout">
-							<h2>My Orders</h2>
-						</div>
-						<div class="banner-wilmington">
-							<img alt="logo" src="assets/img/logo-s.jpg">
-							<h6>Kennington Lane Cafe</h6>
-						</div>
-						<ul>
-							<li class="price-list">
-							<i class="closeButton fa-solid fa-xmark"></i>
-							<div class="counter-container">
-								<div class="counter-food">
-									<img alt="food" src="assets/img/order-1.png">
-									<h4>Pasta, kiwi and sauce chilli</h4>
-								</div>
-								<h3>$39</h3>
-							</div>
-							<div class="price">
-									<div>
-					              		<h2>$39</h2>
-					              		<span>Sum</span>
-					              	</div>
-					              		<div>
-						             	 	<div class="qty-input">
-												<button class="qty-count qty-count--minus" data-action="minus" type="button">-</button>
-												<input class="product-qty" type="number" name="product-qty" min="0" value="1">
-												<button class="qty-count qty-count--add" data-action="add" type="button">+</button>
-											</div>
-											<span>Quantity</span>
-										</div>
-										</div>
-							</li>
-							<li class="price-list">
-							<i class="closeButton fa-solid fa-xmark"></i>
-							<div class="counter-container">
-								<div class="counter-food">
-									<img alt="food" src="assets/img/order-2.png">
-									<h4>Rice with shrimps and kiwi</h4>
-								</div>
-								<h3>$49</h3>
-							</div>
-							<div class="price">
-									<div>
-					              		<h2>$49</h2>
-					              		<span>Sum</span>
-					              	</div>
-					              		<div>
-						             	 	<div class="qty-input">
-												<button class="qty-count qty-count--minus" data-action="minus" type="button">-</button>
-												<input class="product-qty" type="number" name="product-qty" min="0" value="1">
-												<button class="qty-count qty-count--add" data-action="add" type="button">+</button>
-											</div>
-											<span>Quantity</span>
-										</div>
-										</div>
-							</li>
-						</ul>
-						<div class="totel-price">
-							<span>Total order:</span>
-							<h5>$137</h5>
-						</div>
-						<div class="totel-price">
-							<span>To pay:</span>
-							<h2>$137</h2>
-						</div>
-						<button class="button-price">Checkout</button>
-
-					</div>
-            	 </div>
-         	 </div> -->
-         	 <div class="mobile-nav hmburger-menu" id="mobile-nav" style="display:block;">
+		<div class="mobile-nav hmburger-menu" id="mobile-nav" style="display:block;">
 
 
             <div class="res-log">
@@ -204,28 +128,15 @@
           				<p>Con <strong>Ecobikes</strong>, tus entregas llegan a tiempo y sin contaminar. 
              			La forma inteligente y verde de mover tu negocio en la ciudad.</p>
 						<div class="cta-group d-flex align-items-center gap-3 mt-4">
-							<a href="#servicios" class="button button-2">Comenzar ahora</a>
-							<a href="#como-funciona" class="text-link">Ver cómo funciona →</a>
+							<a href="#unete" class="button button-2">Comenzar ahora</a>
+							<a href="#como-funciona" class="button button-2">Ver cómo funciona →</a>
 						</div>
 					</div>
 				</div>
 				<div class="col-lg-6" data-aos="fade-up"  data-aos-delay="300" data-aos-duration="400">
 					<div class="img-restaurant">
 						<img alt="man" src="assets/img/photo-1.png">
-						<!-- <div class="wilmington">
-							<img alt="img" src="assets/img/photo-2.jpg">
-							<div>
-								<p>Restaurant of the Month</p>
-								<h6>The Wilmington</h6>
-								<div>
-									<i class="fa-solid fa-star"></i>
-									<i class="fa-solid fa-star"></i>
-									<i class="fa-solid fa-star"></i>
-									<i class="fa-solid fa-star"></i>
-									<i class="fa-regular fa-star-half-stroke"></i>
-								</div>
-							</div>
-						</div> -->
+						
 						<div class="wilmington location-restaurant">
 							<i class="fa-solid fa-location-dot"></i>
 							<div>
@@ -338,7 +249,7 @@
 	</div>
 	</section>
 	<!-- reviews-sections -->
-	<section class="reviews-sections gap">
+	<!-- <section class="reviews-sections gap">
 		<div class="container">
 			<div class="row align-items-center">
 				<div class="col-xl-6 col-lg-12" data-aos="fade-up"  data-aos-delay="200" data-aos-duration="300">
@@ -401,45 +312,72 @@
 				</div>
 			</div>
 		</div>
-	</section>
+	</section> -->
 	<!-- join-partnership -->
-	<section id="unete" class="join-partnership gap" style="background-color: #363636;">
-		<div class="container">
-			<h2 class="text-center text-white" data-aos="fade-up" data-aos-delay="100" data-aos-duration="300">
-			Sé parte del movimiento verde 🌎
-			</h2>
-			<p class="text-center text-light mb-5" data-aos="fade-up" data-aos-delay="150" data-aos-duration="400">
-			Únete a <strong>Ecobikes</strong> y pedalea hacia un futuro más limpio.  
-			Ya sea como <em>biker</em> o como comercio aliado, juntos hacemos que la ciudad se mueva mejor.
-			</p>
 
-			<div class="row">
-			<!-- Bikers -->
-			<div class="col-lg-6" data-aos="flip-up" data-aos-delay="200" data-aos-duration="300">
-				<div class="join-img position-relative overflow-hidden rounded-4">
-				<img alt="biker" src="assets/img/photo-6.jpg" class="img-fluid">
-				<div class="Join-courier position-absolute bottom-0 start-0 p-4 bg-dark bg-opacity-75 w-100 text-center">
-					<h3 class="text-white mb-3">Únete como Biker</h3>
-					<a  class="button button-2">Postular ahora <i class="fa-solid fa-arrow-right"></i></a>
-					<p class="text-light small mb-4">Gana por cada entrega, trabaja con libertad y contribuye al cambio climático con cada pedaleada.</p>
-				</div>
-				</div>
-			</div>
+	<section id="unete" class="join-partnership py-5" style="background: linear-gradient(180deg, #2e2e2e 0%, #1e1e1e 100%);">
+  <div class="container">
 
-			<!-- Comercios -->
-			<div class="col-lg-6" data-aos="flip-up" data-aos-delay="300" data-aos-duration="400">
-				<div class="join-img position-relative overflow-hidden rounded-4">
-				<img alt="merchant" src="assets/img/photo-7.jpg" class="img-fluid">
-				<div class="Join-courier position-absolute bottom-0 start-0 p-4 bg-dark bg-opacity-75 w-100 text-center">
-					<h3 class="text-white mb-3">Asóciate como Comercio</h3>
-					<a  class="button button-2">Solicitar ahora <i class="fa-solid fa-arrow-right"></i></a>
-					<p class="text-light small mb-4">Haz tus entregas más rápidas, sostenibles y sin emisiones. Conecta tu marca al futuro verde.</p>
-				</div>
-				</div>
-			</div>
-			</div>
-		</div>
-	</section>
+    <!-- TITULO -->
+    <h2 class="text-center text-white fw-bold mb-3" data-aos="fade-up">
+      Sé parte del movimiento verde 🌎
+    </h2>
+
+    <p class="text-center text-light mb-5 fs-5" style="max-width: 720px; margin: 0 auto;" data-aos="fade-up" data-aos-delay="150">
+      Únete a <strong>Ecobikes</strong> y pedalea hacia un futuro más limpio.  
+      Ya sea como biker o comercio aliado, juntos hacemos que la ciudad se mueva mejor.
+    </p>
+
+    <div class="row g-4">
+
+      <!-- CARD BIKER -->
+      <div class="col-lg-6" data-aos="zoom-in" data-aos-delay="200">
+        <div class="join-card position-relative rounded-4 overflow-hidden shadow-lg">
+
+          <img src="assets/img/photo-6.jpg" class="img-fluid w-100" alt="Únete como Biker">
+
+          <div class="join-overlay p-4 text-center">
+            <h3 class="text-white mb-3 fw-bold">Únete como Biker</h3>
+
+            <p class="text-white-50 small mb-3 px-2">
+              Gana por cada entrega, trabaja con libertad y únete al movimiento verde.  
+              No necesitas bicicleta propia: en Santiago puedes arrendar una o usar sistemas de bicicletas compartidas.
+            </p>
+
+            <a  data-bs-toggle="modal" data-bs-target="#modalBiker" class="btn btn-success px-4 py-2 rounded-pill fw-semibold">
+              Postular ahora <i class="fa-solid fa-arrow-right ms-1"></i>
+            </a>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- CARD COMERCIO -->
+      <div class="col-lg-6" data-aos="zoom-in" data-aos-delay="300">
+        <div class="join-card position-relative rounded-4 overflow-hidden shadow-lg">
+
+          <img src="assets/img/photo-7.jpg" class="img-fluid w-100" alt="Únete como Comercio">
+
+          <div class="join-overlay p-4 text-center">
+            <h3 class="text-white mb-3 fw-bold">Asóciate como Comercio</h3>
+
+            <p class="text-white-50 small mb-3 px-2">
+              Entregas rápidas, sostenibles y sin emisiones. Conecta tu marca al futuro verde con un sistema de reparto ecológico.
+            </p>
+
+            <a href="#" class="btn btn-success px-4 py-2 rounded-pill fw-semibold">
+              Solicitar ahora <i class="fa-solid fa-arrow-right ms-1"></i>
+            </a>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
 	<section id="faq" class="hero-section about gap">
 	<div class="container">
 		<div class="row align-items-center">
@@ -460,274 +398,287 @@
 	</div>
 	</section>
 
-<section id="faq" class="faq-section gap">
-  <div class="container">
-    <div class="text-center mb-5" data-aos="fade-up" data-aos-delay="100" data-aos-duration="300">
-      <h2 class="fw-bold">Preguntas Frecuentes</h2>
-      <p class="text-muted">
-        Todo lo que necesitas saber para formar parte de <strong>Ecobikes</strong>, ya sea como <em>biker</em>,
-        comercio aliado o usuario que confía en la movilidad verde.
-      </p>
-    </div>
+	<section class="faq-section gap">
+	<div class="container">
+		<div class="text-center mb-5" data-aos="fade-up" data-aos-delay="100" data-aos-duration="300">
+		<h2 class="fw-bold">Preguntas Frecuentes</h2>
+		<p class="text-muted">
+			Todo lo que necesitas saber para formar parte de <strong>Ecobikes</strong>, ya sea como <em>biker</em>,
+			comercio aliado o usuario que confía en la movilidad verde.
+		</p>
+		</div>
 
-    <div class="row align-items-start">
-      <!-- 🖼️ Columna izquierda con imagen -->
-      <div class="col-lg-5 mb-4 mb-lg-0 text-center">
-        <div class="faq-image-wrapper">
-          <img id="faqImage" src="assets/img/biker.png" alt="Biker Ecobikes" class="">
-        </div>
-      </div>
+		<div class="row align-items-start">
+		<!-- 🖼️ Columna izquierda con imagen -->
+		<div class="col-lg-5 mb-4 mb-lg-0 text-center">
+			<div class="faq-image-wrapper">
+			<img id="faqImage" src="assets/img/biker.png" alt="Biker Ecobikes" class="">
+			</div>
+		</div>
 
-      <!-- 📋 Columna derecha con tabs -->
-      <div class="col-lg-7">
-  
-				<!-- Tabs -->
-		<ul class="nav nav-pills justify-content-center mb-4" id="faq-tabs" role="tablist">
-		<li class="nav-item" role="presentation">
-			<button class="nav-link active" id="bikers-tab" data-bs-toggle="pill" data-bs-target="#bikers" type="button" role="tab">
-			Bikers
-			</button>
-		</li>
-		<li class="nav-item" role="presentation">
-			<button class="nav-link" id="business-tab" data-bs-toggle="pill" data-bs-target="#business" type="button" role="tab">
-			Comercios
-			</button>
-		</li>
-		<li class="nav-item" role="presentation">
-			<button class="nav-link" id="users-tab" data-bs-toggle="pill" data-bs-target="#users" type="button" role="tab">
-			Usuarios
-			</button>
-		</li>
-		</ul>
-
-		<!-- Contenido de tabs -->
-		<div class="tab-content" id="faq-tabContent">
-
-		<!-- 🧑‍🚴 Bikers -->
-		<div class="tab-pane fade show active" id="bikers" role="tabpanel" aria-labelledby="bikers-tab">
-			<div class="accordion" id="accordionBikers">
-			<div class="accordion-item">
-				<h2 class="accordion-header" id="q1">
-				<button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#a1" aria-expanded="true" style="color: #31862f; background: #31862f2b;">
-					¿Cómo puedo convertirme en biker Ecobikes?
+		<!-- 📋 Columna derecha con tabs -->
+		<div class="col-lg-7">
+	
+					<!-- Tabs -->
+			<ul class="nav nav-pills justify-content-center mb-4" id="faq-tabs" role="tablist">
+			<li class="nav-item" role="presentation">
+				<button class="nav-link active" id="bikers-tab" data-bs-toggle="pill" data-bs-target="#bikers" type="button" role="tab">
+				Bikers
 				</button>
+			</li>
+			<li class="nav-item" role="presentation">
+				<button class="nav-link" id="business-tab" data-bs-toggle="pill" data-bs-target="#business" type="button" role="tab">
+				Comercios
+				</button>
+			</li>
+			<li class="nav-item" role="presentation">
+				<button class="nav-link" id="users-tab" data-bs-toggle="pill" data-bs-target="#users" type="button" role="tab">
+				Usuarios
+				</button>
+			</li>
+			</ul>
+
+			<!-- Contenido de tabs -->
+			<div class="tab-content" id="faq-tabContent">
+
+			<!-- 🧑‍🚴 Bikers -->
+			<div class="tab-pane fade show active" id="bikers" role="tabpanel" aria-labelledby="bikers-tab">
+				<div class="accordion" id="accordionBikers">
+				<div class="accordion-item">
+					<h2 class="accordion-header" id="q1">
+					<button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#a1" aria-expanded="true" style="color: #31862f; background: #31862f2b;">
+						¿Cómo puedo convertirme en biker Ecobikes?
+					</button>
+					</h2>
+					<div id="a1" class="accordion-collapse collapse show" data-bs-parent="#accordionBikers">
+					<div class="accordion-body">
+						Solo necesitas una bicicleta, conexión a internet y energía positiva para pedalear por tu ciudad.  
+						Regístrate aquí <a href="#modalBiker" data-bs-toggle="modal" class="btn btn-success px-4 py-2 rounded-pill fw-semibold">Únete ahora</a>
+						</div>
+					</div>
+				</div>
+				<div class="accordion-item">
+					<h2 class="accordion-header" id="q2">
+					<button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#a2" aria-expanded="true" style="color: #31862f; background: #31862f2b;">
+						¿Qué te ofrecemos?
+					</button>
+					</h2>
+					<div id="a2" class="accordion-collapse collapse " data-bs-parent="#accordionBikers">
+					<div class="accordion-body">
+						<ul>
+							<li> <i class="fa-solid fa-bicycle"></i> Ingresos superiores a la competencia ya que cobramos menos comisión, nuestros
+							socios ciclistas son una prioridad para nosotros ya que parte del objetivo es apoyar
+							al deporte nacional y proporcionar en cierta forma un entrenamiento bien pagado.</li>
+							<li> <i class="fa-solid fa-bicycle"></i> Flexibilidad total de horarios.</li>
+							<li> <i class="fa-solid fa-bicycle"></i> Trabajo al aire libre, sin jefes ni rutinas aburridas.</li>
+							<li> <i class="fa-solid fa-bicycle"></i> Formar parte de una comunidad ciclista con valores ecológicos.</li>
+							<li> <i class="fa-solid fa-bicycle"></i> Soporte y acompañamiento constante.</li>
+							<li> <i class="fa-solid fa-bicycle"></i> Descuentos y beneficios exclusivos para repartidores.</li>
+							<li> <i class="fa-solid fa-bicycle"></i> Importantes premios mensuales en dinero efectivo por desempeño.</li>
+							<li> <i class="fa-solid fa-bicycle"></i> Pagos semanales.</li>
+						</ul>
+					</div>
+					</div>
+				</div>
+				<div class="accordion-item">
+					<h2 class="accordion-header" id="q3">
+					<button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#a3" aria-expanded="true" style="color: #31862f; background: #31862f2b;">
+						¿Qué necesitas?
+					</button>
+					</h2>
+					<div id="a3" class="accordion-collapse collapse " data-bs-parent="#accordionBikers">
+					<div class="accordion-body">
+						<ul>
+							<li> <i class="fa-solid fa-bicycle"></i> Bicicleta y casco.</li>
+							<li> <i class="fa-solid fa-bicycle"></i> Celular con conexión a internet.</li>
+							<li> <i class="fa-solid fa-bicycle"></i> Ganas de moverte, cuidar el planeta y generar impacto positivo.</li>
+							
+						</ul>
+						<p><span>Pedalea hacia un futuro más limpio y sostenible. <br>
+						Cada entrega cuenta. Cada pedal cambia algo.</span></p>
+						<a href="#modalBiker" data-bs-toggle="modal" class="btn btn-success px-4 py-2 rounded-pill fw-semibold">Únete ahora y conviértete en parte del equipo verde: ecobikes.cl</a>
+					</div>
+					</div>
+				</div>
+				<div class="accordion-item">
+				<h2 class="accordion-header" id="q4">
+					<button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#a4" style="color: #31862f; background: #31862f2b;">
+					¿Necesito tener bicicleta propia?
+					</button>
 				</h2>
-				<div id="a1" class="accordion-collapse collapse show" data-bs-parent="#accordionBikers">
-				<div class="accordion-body">
-					Solo necesitas una bicicleta, conexión a internet y energía positiva para pedalear por tu ciudad.  
-					Regístrate en <strong>become-biker.html</strong> y te contactaremos para comenzar.
+				<div id="a4" class="accordion-collapse collapse" data-bs-parent="#accordionBikers">
+					<div class="accordion-body">
+					No es obligatorio tener bicicleta propia.<br>
+					En Santiago existen múltiples alternativas para conseguir una: arriendos por día, planes mensuales económicos presentes en distintos puntos de la ciudad, e incluso servicios de bicicletas prestadas.<br>
+					Lo importante es que puedas movilizarte de forma segura y constante para realizar tus entregas.
+					</div>
+				</div>
+				</div>
+				<div class="accordion-item">
+					<h2 class="accordion-header" id="q5">
+					<button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#a5" style="color: #31862f; background: #31862f2b;">
+						¿Cuánto puedo ganar?
+					</button>
+					</h2>
+					<div id="a5" class="accordion-collapse collapse" data-bs-parent="#accordionBikers">
+					<div class="accordion-body">
+						Tus ganancias dependen de las entregas realizadas. Recibes pago por pedido completado, y puedes
+						sumar <strong>bonos por rendimiento y uso de bici eléctrica</strong> ⚡.
+					</div>
+					</div>
+				</div>
+				<div class="accordion-item">
+					<h2 class="accordion-header" id="q6">
+					<button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#a6" style="color: #31862f; background: #31862f2b;">
+						¿Necesito experiencia previa?
+					</button>
+					</h2>
+					<div id="a6" class="accordion-collapse collapse" data-bs-parent="#accordionBikers">
+					<div class="accordion-body">
+						No necesitas experiencia, solo compromiso, responsabilidad y una actitud amigable.  
+						Nosotros te capacitamos y acompañamos en tus primeras entregas.
+					</div>
+					</div>
 				</div>
 				</div>
 			</div>
 
-			<div class="accordion-item">
-				<h2 class="accordion-header" id="q2">
-				<button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#a2" style="color: #31862f; background: #31862f2b;">
-					¿Cuánto puedo ganar?
-				</button>
-				</h2>
-				<div id="a2" class="accordion-collapse collapse" data-bs-parent="#accordionBikers">
-				<div class="accordion-body">
-					Tus ganancias dependen de las entregas realizadas. Recibes pago por pedido completado, y puedes
-					sumar <strong>bonos por rendimiento y uso de bici eléctrica</strong> ⚡.
+			<!-- 🏪 Comercios -->
+			<div class="tab-pane fade" id="business" role="tabpanel" aria-labelledby="business-tab">
+				<div class="accordion" id="accordionBusiness">
+				<div class="accordion-item">
+					<h2 class="accordion-header">
+					<button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#b1" style="color: #31862f; background: #31862f2b;">
+						¿Cómo registro mi negocio en Ecobikes?
+					</button>
+					</h2>
+					<div id="b1" class="accordion-collapse collapse show" data-bs-parent="#accordionBusiness">
+					<div class="accordion-body">
+						Solo registra aquí <a href="#modalPartner" data-bs-toggle="modal" class="btn btn-success px-4 py-2 rounded-pill fw-semibold">Únete ahora</a>, completa tus datos y en minutos podrás empezar a
+						enviar con nuestra flota ecológica. Ideal para tiendas, restaurantes o e-commerce locales.
+					</div>
+					</div>
+				</div>
+
+				<div class="accordion-item">
+					<h2 class="accordion-header">
+					<button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#b2" style="color: #31862f; background: #31862f2b;">
+						¿Qué beneficios tiene para mi negocio?
+					</button>
+					</h2>
+					<div id="b2" class="accordion-collapse collapse" data-bs-parent="#accordionBusiness">
+					<div class="accordion-body">
+						Envíos rápidos, cero emisiones, tarifas justas y una imagen de marca responsable con el medio ambiente.  
+						Además, obtienes acceso a reportes y soporte técnico especializado 🌿.
+					</div>
+					</div>
+				</div>
+
+				<div class="accordion-item">
+					<h2 class="accordion-header">
+					<button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#b3" style="color: #31862f; background: #31862f2b;">
+						¿Dónde opera Ecobikes?
+					</button>
+					</h2>
+					<div id="b3" class="accordion-collapse collapse" data-bs-parent="#accordionBusiness">
+					<div class="accordion-body">
+						Actualmente estamos presentes en <strong>12 comunas</strong> y expandiéndonos cada mes.  
+						Si tu negocio aún no está en nuestra zona, te avisaremos cuando lleguemos. 🌎
+					</div>
+					</div>
 				</div>
 				</div>
 			</div>
 
-			<div class="accordion-item">
-				<h2 class="accordion-header" id="q3">
-				<button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#a3" style="color: #31862f; background: #31862f2b;">
-					¿Necesito experiencia previa?
-				</button>
-				</h2>
-				<div id="a3" class="accordion-collapse collapse" data-bs-parent="#accordionBikers">
-				<div class="accordion-body">
-					No necesitas experiencia, solo compromiso, responsabilidad y una actitud amigable.  
-					Nosotros te capacitamos y acompañamos en tus primeras entregas.
+			<!-- 👤 Usuarios -->
+			<div class="tab-pane fade" id="users" role="tabpanel" aria-labelledby="users-tab">
+				<div class="accordion" id="accordionUsers">
+				<div class="accordion-item">
+					<h2 class="accordion-header">
+					<button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#u1" style="color: #31862f; background: #31862f2b;">
+						¿Cómo puedo solicitar un envío?
+					</button>
+					</h2>
+					<div id="u1" class="accordion-collapse collapse show" data-bs-parent="#accordionUsers">
+					<div class="accordion-body">
+						Desde la web o chat de whatsapp, selecciona origen y destino, y un biker cercano tomará tu pedido.  
+						Podrás seguir el recorrido en tiempo real.
+					</div>
+					</div>
+				</div>
+
+				<div class="accordion-item">
+					<h2 class="accordion-header">
+					<button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#u2" style="color: #31862f; background: #31862f2b;">
+						¿Qué tipo de paquetes puedo enviar?
+					</button>
+					</h2>
+					<div id="u2" class="accordion-collapse collapse" data-bs-parent="#accordionUsers">
+					<div class="accordion-body">
+						Puedes enviar documentos, productos o paquetes de hasta <strong>10 kg</strong>.  
+						No transportamos sustancias peligrosas ni animales, por seguridad.
+					</div>
+					</div>
+				</div>
+
+				<div class="accordion-item">
+					<h2 class="accordion-header">
+					<button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#u3" style="color: #31862f; background: #31862f2b;">
+						¿Cómo puedo pagar mi envío?
+					</button>
+					</h2>
+					<div id="u3" class="accordion-collapse collapse" data-bs-parent="#accordionUsers">
+					<div class="accordion-body">
+						Aceptamos pagos con transferencia.  
+						Muy pronto: <strong>Ecobikes Wallet</strong> 💳 para tus envíos recurrentes.
+					</div>
+					</div>
 				</div>
 				</div>
 			</div>
 			</div>
 		</div>
-
-		<!-- 🏪 Comercios -->
-		<div class="tab-pane fade" id="business" role="tabpanel" aria-labelledby="business-tab">
-			<div class="accordion" id="accordionBusiness">
-			<div class="accordion-item">
-				<h2 class="accordion-header">
-				<button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#b1" style="color: #31862f; background: #31862f2b;">
-					¿Cómo registro mi negocio en Ecobikes?
-				</button>
-				</h2>
-				<div id="b1" class="accordion-collapse collapse show" data-bs-parent="#accordionBusiness">
-				<div class="accordion-body">
-					Solo ingresa a <strong>become-partner.html</strong>, completa tus datos y en minutos podrás empezar a
-					enviar con nuestra flota ecológica. Ideal para tiendas, restaurantes o e-commerce locales.
-				</div>
-				</div>
-			</div>
-
-			<div class="accordion-item">
-				<h2 class="accordion-header">
-				<button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#b2" style="color: #31862f; background: #31862f2b;">
-					¿Qué beneficios tiene para mi negocio?
-				</button>
-				</h2>
-				<div id="b2" class="accordion-collapse collapse" data-bs-parent="#accordionBusiness">
-				<div class="accordion-body">
-					Envíos rápidos, cero emisiones, tarifas justas y una imagen de marca responsable con el medio ambiente.  
-					Además, obtienes acceso a reportes y soporte técnico especializado 🌿.
-				</div>
-				</div>
-			</div>
-
-			<div class="accordion-item">
-				<h2 class="accordion-header">
-				<button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#b3" style="color: #31862f; background: #31862f2b;">
-					¿Dónde opera Ecobikes?
-				</button>
-				</h2>
-				<div id="b3" class="accordion-collapse collapse" data-bs-parent="#accordionBusiness">
-				<div class="accordion-body">
-					Actualmente estamos presentes en <strong>12 comunas</strong> y expandiéndonos cada mes.  
-					Si tu negocio aún no está en nuestra zona, te avisaremos cuando lleguemos. 🌎
-				</div>
-				</div>
-			</div>
-			</div>
 		</div>
-
-		<!-- 👤 Usuarios -->
-		<div class="tab-pane fade" id="users" role="tabpanel" aria-labelledby="users-tab">
-			<div class="accordion" id="accordionUsers">
-			<div class="accordion-item">
-				<h2 class="accordion-header">
-				<button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#u1" style="color: #31862f; background: #31862f2b;">
-					¿Cómo puedo solicitar un envío?
-				</button>
-				</h2>
-				<div id="u1" class="accordion-collapse collapse show" data-bs-parent="#accordionUsers">
-				<div class="accordion-body">
-					Desde la web o la app, selecciona origen y destino, y un biker cercano tomará tu pedido.  
-					Podrás seguir el recorrido en tiempo real 📍.
-				</div>
-				</div>
-			</div>
-
-			<div class="accordion-item">
-				<h2 class="accordion-header">
-				<button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#u2" style="color: #31862f; background: #31862f2b;">
-					¿Qué tipo de paquetes puedo enviar?
-				</button>
-				</h2>
-				<div id="u2" class="accordion-collapse collapse" data-bs-parent="#accordionUsers">
-				<div class="accordion-body">
-					Puedes enviar documentos, productos o paquetes de hasta <strong>10 kg</strong>.  
-					No transportamos sustancias peligrosas ni animales, por seguridad.
-				</div>
-				</div>
-			</div>
-
-			<div class="accordion-item">
-				<h2 class="accordion-header">
-				<button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#u3" style="color: #31862f; background: #31862f2b;">
-					¿Cómo puedo pagar mi envío?
-				</button>
-				</h2>
-				<div id="u3" class="accordion-collapse collapse" data-bs-parent="#accordionUsers">
-				<div class="accordion-body">
-					Aceptamos pagos con transferencia.  
-					Muy pronto: <strong>Ecobikes Wallet</strong> 💳 para tus envíos recurrentes.
-				</div>
-				</div>
-			</div>
-			</div>
-		</div>
-		</div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<script>
-  // 🖼️ Cambio dinámico de imagen según el tab activo
-  const faqImage = document.getElementById("faqImage");
-  const tabButtons = document.querySelectorAll("#faq-tabs button");
-
-  tabButtons.forEach(btn => {
-    btn.addEventListener("shown.bs.tab", (event) => {
-      const targetId = event.target.id;
-      switch (targetId) {
-        case "bikers-tab":
-          faqImage.src = "assets/img/faq-biker.jpg";
-          faqImage.alt = "Biker Ecobikes";
-          break;
-        case "business-tab":
-          faqImage.src = "assets/img/faq-business.jpg";
-          faqImage.alt = "Comercios aliados Ecobikes";
-          break;
-        case "users-tab":
-          faqImage.src = "assets/img/faq-users.jpg";
-          faqImage.alt = "Usuarios Ecobikes";
-          break;
-      }
-    });
-  });
-</script>
-
-<style>
-  .faq-image-wrapper img {
-    transition: opacity 0.4s ease-in-out, transform 0.4s ease-in-out;
-  }
-  .faq-image-wrapper img.fade {
-    opacity: 0.4;
-    transform: scale(0.98);
-  }
-</style>
+	</div>
+	</section>
 
 <!-- subscribe-section -->
-	<section class="subscribe-section gap" style="background:#fcfcfc">
-		<div class="container">
-			<div class="row align-items-center">
-				<div class="col-lg-6" data-aos="flip-up"  data-aos-delay="200" data-aos-duration="300">
-					<div class="img-subscribe">
-						<img alt="Illustration" src="assets/img/illustration-4.png">
-					</div>
-				</div>
-				<div class="col-lg-5 offset-lg-1" data-aos="flip-up"  data-aos-delay="300" data-aos-duration="400">
-					<div class="get-the-menu">
-						<h2>Dile a tus amigos que usen Ecobikes, recibe tus envíos con Ecobikes</h2>
-						<form>
-							<i class="fa-regular fa-bell"></i>
-							<input type="text" name="email" placeholder="Enter email address">
-							<button class="button button-2">¡Sí, quiero!</button>
-						</form>
-					</div>
-				</div>
-			</div>
-		</div>
-	</section>
-	<section id="comunas" class="coverage-section gap" id="comunas">
-		<div class="container text-center" data-aos="fade-up">
-			<h2>Cubrimos tu zona</h2>
-			<p>Actualmente estamos presentes en 12 comunas y seguimos creciendo cada mes.</p>
-			<div class="map-frame mt-4">
-			<iframe 
-				src="https://www.google.com/maps/d/embed?mid=TU_ID_MAPA"
-				width="100%" height="400" style="border:0; border-radius: 10px;">
-			</iframe>
-			</div>
-		</div>
-	</section>
-	<section class="partners-section gap text-center">
+
+		<section class="subscribe-section gap" style="background:#fcfcfc">
 	<div class="container">
-		<h2>Nuestros aliados</h2>
-		<p>Comercios locales, cafeterías y tiendas ecológicas que ya confían en Ecobikes.</p>
-		<div class="row justify-content-center mt-4">
-		<div class="col-4 col-md-2"><img src="assets/img/partner1.png" class="img-fluid grayscale"></div>
-		<div class="col-4 col-md-2"><img src="assets/img/partner2.png" class="img-fluid grayscale"></div>
-		<div class="col-4 col-md-2"><img src="assets/img/partner3.png" class="img-fluid grayscale"></div>
+		<div class="row align-items-center">
+		
+		<div class="col-lg-6" data-aos="flip-up" data-aos-delay="200">
+			<div class="img-subscribe">
+			<img alt="Illustration" src="assets/img/illustration-4.png">
+			</div>
 		</div>
+
+		<div class="col-lg-5 offset-lg-1" data-aos="flip-up" data-aos-delay="300">
+			<div class="get-the-menu">
+			<h2>Conversa con nosotros por WhatsApp</h2>
+
+			<a href="https://wa.me/56XXXXXXXX" target="_blank" 
+				class="button button-2 d-flex align-items-center gap-2"
+				style="font-size:1.1rem;">
+				<i class="fa-brands fa-whatsapp" style="font-size:1.6rem;"></i>
+				Abrir WhatsApp
+			</a>
+
+			</div>
+		</div>
+
+		</div>
+	</div>
+	</section>
+
+
+		<section id="comunas" class="coverage-section gap">
+	<div class="container text-center">
+		<h2>Cubrimos tu zona</h2>
+		<p>Estas son las comunas donde Ecobikes ya está operando.</p>
+
+		<div id="mapEcobikes" style="width:100%; height:450px; border-radius:12px; overflow:hidden;"></div>
 	</div>
 	</section>
 
@@ -744,17 +695,7 @@
 						<p>Somos una empresa que ofrece servicios de entrega en Bicicletas, somos Ecobikes.</p>
 					</div>
 				</div>
-				<!-- <div class="col-lg-3 col-md-6 col-sm-12">
-					<div class="menu">
-						<h4>Menu</h4>
-						<ul class="footer-menu">
-							<li><a href="index.html">home<i class="fa-solid fa-arrow-right"></i></a></li>
-							<li><a href="about.html">about us<i class="fa-solid fa-arrow-right"></i></a></li>
-							<li><a href="restaurants.html">Restaurants<i class="fa-solid fa-arrow-right"></i></a></li>
-							<li><a href="contacts.html">Contacts<i class="fa-solid fa-arrow-right"></i></a></li>
-						</ul>
-					</div>
-				</div> -->
+			
 				<div class="col-lg-4 col-md-6 col-sm-12">
 					<div class="menu contacts">
 						<h4>Contactos</h4>
@@ -783,30 +724,237 @@
 	</footer>
 	
 	<a href="https://wa.me/56976685555" class="whatsapp-float" target="_blank">
-  <i class="fa-brands fa-whatsapp"></i>
-</a>
-<script src="assets/js/ecobikes.js"></script>
+		<i class="fa-brands fa-whatsapp"></i>
+		</a>
 
 
-<style>
-.whatsapp-float {
-  position: fixed;
-  bottom: 20px;
-  right: 20px;
-  background-color: #25D366;
-  color: white;
-  font-size: 28px;
-  padding: 15px;
-  border-radius: 50%;
-  z-index: 999;
-  box-shadow: 0 3px 8px rgba(0,0,0,0.3);
-  transition: all .3s;
-}
-.whatsapp-float:hover {
-  transform: scale(1.1);
-  background-color: #1ebe5d;
-}
-</style>
+	<!-- MODAL BIKER -->
+	<div class="modal fade" id="modalBiker" tabindex="-1">
+	<div class="modal-dialog modal-dialog-centered">
+		<div class="modal-content border-0 rounded-4 shadow-lg">
+
+		<div class="modal-header text-white" style="background:#31862f;">
+			<h5 class="modal-title">Postulación de Biker Ecobikes</h5>
+			<button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+		</div>
+
+		<div class="modal-body p-4">
+
+			<form id="formBikerWizard" enctype="multipart/form-data">
+
+				<!-- 🔵 INDICADOR DE PASOS -->
+				<div class="steps-indicator mb-4 text-center">
+					<span class="step-circle active" data-step="1">1</span>
+					<span class="step-line"></span>
+					<span class="step-circle" data-step="2">2</span>
+					<span class="step-line"></span>
+					<span class="step-circle" data-step="3">3</span>
+				</div>
+
+				<!-- 🟢 PASO 1: Datos personales -->
+				<div class="wizard-step active" id="step1">
+					<h5 class="fw-bold mb-3">Datos personales</h5>
+
+					<div class="row">
+						<div class="col-md-6 mb-3">
+							<i class="fa-solid fa-user"></i>
+							<label class="form-label fw-bold">Nombre completo</label>
+							<input class="form-control input-eco" type="text" name="name" required>
+						</div>
+
+						<div class="col-md-6 mb-3">
+							<i class="fa-solid fa-envelope"></i>
+							<label class="form-label fw-bold">Correo</label>
+							<input class="form-control input-eco" type="email" name="email" required>
+						</div>
+
+						<div class="col-md-6 mb-3">
+							<i class="fa-solid fa-phone"></i>
+							<label class="form-label fw-bold">Teléfono</label>
+							<input class="form-control input-eco" type="tel" name="phone" required>
+						</div>
+
+						<div class="col-md-6 mb-3">
+							<i class="fa-solid fa-id-card"></i>
+							<label class="form-label fw-bold">RUT</label>
+							<input class="form-control input-eco" type="text" name="rut" required>
+						</div>
+
+						<div class="col-md-6 mb-3">
+							<i class="fa-solid fa-calendar"></i>
+							<label class="form-label fw-bold">Edad</label>
+							<input class="form-control input-eco" type="number" name="age" required>
+						</div>
+
+						<div class="col-md-6 mb-3">
+							<i class="fa-solid fa-heart"></i>
+							<label class="form-label fw-bold">Estado civil</label>
+							<select class="form-control input-eco" name="civil_status" required>
+								<option value="">Elige</option>
+								<option>Soltero/a</option>
+								<option>Casado/a</option>
+								<option>Divorciado/a</option>
+								<option>Viudo/a</option>
+							</select>
+						</div>
+
+						<div class="col-md-6 mb-3">
+							<label class="form-label fw-bold">Ocupación</label>
+							<i class="fa-solid fa-briefcase"></i>
+							<input class="form-control input-eco" type="text" name="occupation" required>
+						</div>
+
+						<div class="col-md-6 mb-3">
+							<i class="fa-solid fa-location-dot"></i>
+							<label class="form-label fw-bold">Comuna</label>
+							<select class="form-control input-eco" name="comuna" required>
+								<option value="">Elige</option>
+								<option>Providencia</option>
+								<option>Las Condes</option>
+								<option>Ñuñoa</option>
+								<option>La Reina</option>
+								<option>Peñalolén</option>
+								<option>Vitacura</option>
+								<option>Lo Barnechea</option>
+								<option>Santiago</option>
+								<option>La Florida</option>
+								<option>Macul</option>
+								<option>Recoleta</option>
+							</select>
+						</div>
+						<div class="col-md-6 mb-3">
+						<i class="fa-solid fa-graduation-cap"></i>
+					<label class="form-label fw-bold">Nivel de estudios</label>
+					<input class="form-control input-eco" type="text" name="education_level">
+					</div>
+
+					<div class="col-md-6 mb-3">
+					<i class="fa-solid fa-heart"></i>
+					<label class="form-label fw-bold">Previsión de salud</label>
+					<input class="form-control input-eco" type="text" name="forecast">
+					</div>
+
+					<div class="col-md-6 mb-3">
+					<i class="fa-solid fa-bars"></i>
+					<label class="form-label fw-bold">AFP</label>
+					<input class="form-control input-eco" type="text" name="afp">
+					</div>
+					</div>
+					
+
+					<button type="button" class="btn-eco w-100 mt-3 next-step">Continuar</button>
+				</div>
+
+				<!-- 🟡 PASO 2: Datos bancarios -->
+				<div class="wizard-step" id="step2">
+					<h5 class="fw-bold mb-3">Datos bancarios</h5>
+
+					<div class="row">
+						<div class="col-md-12 mb-3">
+							<label class="form-label fw-bold">Número de cuenta</label>
+							<i class="fa-solid fa-credit-card"></i>
+							<input class="form-control input-eco" type="text" name="account_number" required>
+						</div>
+
+						<div class="col-md-12 mb-3">
+							<label class="form-label fw-bold">Tipo de cuenta</label>
+							<i class="fa-solid fade-up"></i>
+							<select class="form-control input-eco" name="account_type" required>
+								<option value="">Elige</option>
+								<option>Cuenta Corriente</option>
+								<option>Cuenta Vista</option>
+								<option>Cuenta RUT</option>
+								<option>Cuenta de Ahorro</option>
+							</select>
+						</div>
+
+						<div class="col-md-12 mb-3">
+							<label class="form-label fw-bold">Banco</label>
+							<i class="fa-solid fa-bank"></i>
+							<select class="form-control input-eco" name="bank" required>
+								<option value="">Elige tu banco</option>
+
+								<optgroup label="Bancos Tradicionales">
+									<option>Banco de Chile</option>
+									<option>Banco Estado</option>
+									<option>Banco Santander</option>
+									<option>BCI</option>
+									<option>Itaú</option>
+									<option>Scotiabank</option>
+									<option>Banco Security</option>
+									<option>Banco Falabella</option>
+									<option>Banco BICE</option>
+									<option>Banco Ripley</option>
+									<option>Banco Internacional</option>
+								</optgroup>
+
+								<optgroup label="Billeteras Digitales">
+									<option>Mach</option>
+									<option>Tenpo</option>
+									<option>Cuenta RUT</option>
+									<option>Mercado Pago</option>
+								</optgroup>
+
+								<optgroup label="Cooperativas / Cajas">
+									<option>Coopeuch</option>
+									<option>Caja Los Andes</option>
+								</optgroup>
+							</select>
+						</div>
+						
+					</div>
+
+					<div class="d-flex justify-content-between mt-3">
+						<button type="button" class="btn btn-secondary prev-step">Atrás</button>
+						<button type="button" class="btn-eco next-step">Continuar</button>
+					</div>
+				</div>
+
+				<!-- 🔴 PASO 3: Documentos -->
+				<div class="wizard-step" id="step3">
+					<h5 class="fw-bold mb-3">Carga tus documentos</h5>
+
+					<div class="row text-center">
+
+						<div class="col-md-4 mb-4">
+							<label class="upload-icon">
+								<i class="fa-solid fa-id-card fa-3x text-success mb-2"></i>
+								<p class="fw-bold">Foto carnet</p>
+								<input type="file" name="photo_face" required accept="image/*">
+							</label>
+						</div>
+
+						<div class="col-md-4 mb-4">
+							<label class="upload-icon">
+								<i class="fa-solid fa-file-pdf fa-3x text-danger mb-2"></i>
+								<p class="fw-bold">Certificado</p>
+								<input type="file" name="background_certificate" required>
+							</label>
+						</div>
+
+						<div class="col-md-4 mb-4">
+							<label class="upload-icon">
+								<i class="fa-solid fa-user-circle fa-3x text-primary mb-2"></i>
+								<p class="fw-bold">Foto rostro</p>
+								<input type="file" name="passport_photo" required accept="image/*">
+							</label>
+						</div>
+
+					</div>
+
+					<div class="d-flex justify-content-between mt-3">
+						<button type="button" class="btn btn-secondary prev-step">Atrás</button>
+						<button type="submit" class="btn-eco">Enviar solicitud</button>
+					</div>
+
+				</div>
+
+			</form>
+
+		</div>
+		</div>
+	</div>
+	</div>
 
 	<!-- bootstrap -->
 	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0-beta1/dist/js/bootstrap.bundle.min.js" integrity="sha384-pprn3073KE6tl6bjs2QrFaJGz5/SUsLqktiwsUTF55Jfv3qYSDhgCecCxMW52nD2" crossorigin="anonymous"></script>
@@ -820,57 +968,342 @@
 	<!-- custom -->
 	<script src="assets/js/custom.js"></script>
 
-
-  <!-- bslthemes.com buttons html end -->
-
   <!-- bslthemes.com buttons assets begin -->
-  <link rel="stylesheet" href="../../bslthms-advanced-btns/assets/style.css">
-  <script src="../../bslthms-advanced-btns/assets/script.js"></script>
+  <link rel="stylesheet" href="bslthms-advanced-btns/assets/style.css">
+  <script src="bslthms-advanced-btns/assets/script.js"></script>
   <!-- bslthemes.com buttons assets end -->
-
-<script>
-	
-  // Scroll suave
-  document.querySelectorAll('a.scroll').forEach(anchor => {
-    anchor.addEventListener('click', function (e) {
-      e.preventDefault();
-      const target = document.querySelector(this.getAttribute('href'));
-      if (target) {
-        window.scrollTo({
-          top: target.offsetTop - 80,
-          behavior: 'smooth'
-        });
-      }
-    });
-
-  // 🖼️ Cambio dinámico de imagen según el tab activo
-  const faqImage = document.getElementById("faqImage");
-  const tabButtons = document.querySelectorAll("#faq-tabs button");
-
-  tabButtons.forEach(btn => {
-    btn.addEventListener("shown.bs.tab", (event) => {
-      const targetId = event.target.id;
-      switch (targetId) {
-        case "bikers-tab":
-          faqImage.src = "assets/img/biker.png";
-          faqImage.alt = "Biker Ecobikes";
-          break;
-        case "business-tab":
-          faqImage.src = "assets/img/comercios.png";
-          faqImage.alt = "Comercios aliados Ecobikes";
-          break;
-        case "users-tab":
-          faqImage.src = "assets/img/users.png";
-          faqImage.alt = "Usuarios Ecobikes";
-          break;
-      }
-    });
-  });
-
-  });
-
  
+	<script async defer 
+	src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBEhz7bl0-dWsyXFfFsFVBGmF305RIsyko">
+	</script>
+	<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+	<script src="https://unpkg.com/pocketbase/dist/pocketbase.umd.js"></script>
+	<script>
+		// Scroll suave
+		document.querySelectorAll('a.scroll').forEach(anchor => {
+			anchor.addEventListener('click', function (e) {
+				e.preventDefault();
+				const target = document.querySelector(this.getAttribute('href'));
+				if (target) {
+					window.scrollTo({
+						top: target.offsetTop - 80,
+						behavior: 'smooth'
+					});
+				}
+			});
+		});
+
+		// 🖼️ Cambio dinámico de imagen según el tab activo
+		const faqImage = document.getElementById("faqImage");
+		const tabButtons = document.querySelectorAll("#faq-tabs button");
+
+		tabButtons.forEach(btn => {
+			btn.addEventListener("shown.bs.tab", (event) => {
+				const targetId = event.target.id;
+
+				switch (targetId) {
+					case "bikers-tab":
+						faqImage.src = "assets/img/biker.png";
+						faqImage.alt = "Biker Ecobikes";
+						break;
+
+					case "business-tab":
+						faqImage.src = "assets/img/comercios.png";
+						faqImage.alt = "Comercios aliados Ecobikes";
+						break;
+
+					case "users-tab":
+						faqImage.src = "assets/img/users.png";
+						faqImage.alt = "Usuarios Ecobikes";
+						break;
+				}
+			});
+		});
+		</script>
+
+	<script>
+const pb = new PocketBase("https://db.buckapi.site:8020");
+
+document.getElementById("formBikerWizard").addEventListener("submit", async (e) => {
+    e.preventDefault();
+
+    // Archivos
+    const fotoFace = e.target.photo_face.files[0];
+    const certFile = e.target.background_certificate.files[0];
+    const passportPhoto = e.target.passport_photo.files[0];
+
+    if (!fotoFace || !certFile || !passportPhoto) {
+        Swal.fire("Faltan documentos", "Debes subir todos los archivos", "warning");
+        return;
+    }
+
+    // Sanitizar números
+    const phone = Number(e.target.phone.value.replace(/\D/g, ""));
+    const account = Number(e.target.account_number.value.replace(/\D/g, ""));
+
+    // Crear biker
+    const bikerData = new FormData();
+    bikerData.append("name", e.target.name.value);
+    bikerData.append("email", e.target.email.value);
+    bikerData.append("phone", phone);
+    bikerData.append("rut", e.target.rut.value);
+    bikerData.append("age", Number(e.target.age.value));
+    bikerData.append("civil_status", e.target.civil_status.value);
+    bikerData.append("occupation", e.target.occupation.value);
+    bikerData.append("education_level", e.target.education_level.value);
+    bikerData.append("forecast", e.target.forecast.value);
+    bikerData.append("afp", e.target.afp.value);
+    bikerData.append("account_number", account);
+    bikerData.append("account_type", e.target.account_type.value);
+    bikerData.append("bank", e.target.bank.value);
+    bikerData.append("comuna", e.target.comuna.value);
+    bikerData.append("activo", false);
+    bikerData.append("disponible", false);
+    bikerData.append("zona", "");
+
+    let bikerRecord;
+
+    try {
+        bikerRecord = await pb.collection("repartidoresBickes").create(bikerData);
+        console.log("Biker creado:", bikerRecord);
+    } catch (err) {
+        console.error("❌ ERROR biker", err);
+        Swal.fire("Error", "No se pudo crear el biker", "error");
+        return;
+    }
+
+    // Subir documentos
+    const docsData = new FormData();
+    docsData.append("biker", bikerRecord.id);
+    docsData.append("photo_face", fotoFace);
+    docsData.append("background_certificate", certFile);
+    docsData.append("passport_photo", passportPhoto);
+    docsData.append("type", "documentosBiker");
+    docsData.append("userId", bikerRecord.id);
+
+    try {
+        await pb.collection("documentosBiker").create(docsData);
+        console.log("✔ Documentos subidos");
+    } catch (err) {
+        console.error("❌ ERROR documentos", err);
+        Swal.fire("Error", "No se pudieron subir los documentos", "error");
+        return;
+    }
+
+    Swal.fire({
+        icon: "success",
+        title: "¡Postulación enviada!",
+        text: "Tus datos y documentos fueron enviados correctamente.",
+        confirmButtonColor: "#31862f",
+    });
+	// 🧹 Resetear formulario
+e.target.reset();
+
+// 🟢 Volver al paso 1 del wizard
+document.querySelectorAll(".wizard-step").forEach(s => s.classList.remove("active"));
+document.getElementById("step1").classList.add("active");
+
+// Restaurar estilos del indicador de pasos
+document.querySelectorAll(".step-circle").forEach(c => c.classList.remove("active"));
+document.querySelector('.step-circle[data-step="1"]').classList.add("active");
+
+// 🔥 Cerrar modal correctamente
+const modalEl = document.getElementById("modalBiker");
+let modal = bootstrap.Modal.getInstance(modalEl);
+
+if (!modal) modal = new bootstrap.Modal(modalEl);
+
+modal.hide();
+
+// 🧼 Eliminar backdrop
+document.querySelectorAll(".modal-backdrop").forEach(el => el.remove());
+
+// 🔓 Restaurar scroll del body
+document.body.classList.remove("modal-open");
+document.body.style.removeProperty("padding-right");
+
+// 🕑 Pequeño delay para evitar flicker
+setTimeout(() => {
+    modalEl.style.display = "none";
+    modalEl.removeAttribute("aria-hidden");
+}, 200);
+
+});
 </script>
+
+	<script>
+	const steps = document.querySelectorAll(".wizard-step");
+	const circles = document.querySelectorAll(".step-circle");
+	let currentStep = 0;
+
+	function showStep(i) {
+		// Ocultar/mostrar pasos
+		steps.forEach((s, index) => {
+			s.classList.toggle("active", index === i);
+		});
+
+		// Actualizar indicador
+		circles.forEach((c, index) => {
+			c.classList.toggle("active", index === i);
+		});
+
+		// Deshabilitar campos de pasos ocultos
+		steps.forEach((step, index) => {
+			const inputs = step.querySelectorAll("input, select");
+			inputs.forEach(input => {
+				input.disabled = index !== i; 
+			});
+		});
+	}
+
+	document.querySelectorAll(".next-step").forEach(btn => {
+		btn.addEventListener("click", () => {
+			// Validación del paso actual antes de avanzar
+			const currentInputs = steps[currentStep].querySelectorAll("input, select");
+			for (let input of currentInputs) {
+				if (!input.disabled && !input.checkValidity()) {
+					input.reportValidity(); // Muestra el mensaje en el campo
+					return;
+				}
+			}
+
+			if (currentStep < 2) {
+				currentStep++;
+				showStep(currentStep);
+			}
+		});
+	});
+
+	document.querySelectorAll(".prev-step").forEach(btn => {
+		btn.addEventListener("click", () => {
+			if (currentStep > 0) {
+				currentStep--;
+				showStep(currentStep);
+			}
+		});
+	});
+
+	// Inicializar
+	showStep(0);
+	</script>
+	<script>
+	// 📱 VALIDACIÓN Y FORMATEO TELÉFONO CHILENO
+	const phoneInput = document.querySelector("input[name='phone']");
+
+	phoneInput.addEventListener("input", () => {
+		let v = phoneInput.value.replace(/\D/g, ""); // solo números
+
+		// Asegurar código país
+		if (!v.startsWith("56")) v = "56" + v;
+		if (!v.startsWith("569")) v = "569" + v.slice(2);
+
+		// Limitar largo máximo
+		v = v.slice(0, 11);
+
+		// Formato visual +56 9 XXXX XXXX
+		let formatted = "+56 9 ";
+		if (v.length > 3) formatted += v.slice(3, 7);
+		if (v.length > 7) formatted += " " + v.slice(7);
+
+		phoneInput.value = formatted;
+	});
+	</script>
+	<script>
+	// 🪪 FORMATEO Y VALIDACIÓN RUT CHILENO
+	const rutInput = document.querySelector("input[name='rut']");
+
+	rutInput.addEventListener("input", () => {
+		let raw = rutInput.value.replace(/[^0-9kK]/g, "").toUpperCase();
+
+		// Separar cuerpo y DV
+		let cuerpo = raw.slice(0, -1);
+		let dv = raw.slice(-1);
+
+		// Formatear cuerpo
+		let cuerpoFmt = cuerpo
+			.replace(/\B(?=(\d{3})+(?!\d))/g, ".");
+
+		let formatted = cuerpoFmt + (dv ? "-" + dv : "");
+
+		rutInput.value = formatted;
+	});
+
+	// Validador al enviar
+	function validarRut(rut) {
+		rut = rut.replace(/\./g, "").replace("-", "");
+
+		let cuerpo = rut.slice(0, -1);
+		let dv = rut.slice(-1).toUpperCase();
+
+		let suma = 0, multiplo = 2;
+		for (let i = cuerpo.length - 1; i >= 0; i--) {
+			suma += multiplo * parseInt(cuerpo[i]);
+			multiplo = multiplo < 7 ? multiplo + 1 : 2;
+		}
+
+		let dvEsperado = 11 - (suma % 11);
+		dvEsperado = dvEsperado === 11 ? "0" :
+					dvEsperado === 10 ? "K" :
+					dvEsperado.toString();
+
+		return dvEsperado === dv;
+	}
+	</script>
+
+
+	<script>
+	function initMap() {
+
+		// 🌍 Inicializar mapa
+		const map = new google.maps.Map(document.getElementById("mapEcobikes"), {
+		center: { lat: -33.45, lng: -70.65 },
+		zoom: 11,
+		styles: [
+			{ elementType: "geometry", stylers: [{ color: "#f0fdf4" }] },
+			{ elementType: "labels.text.fill", stylers: [{ color: "#064e3b" }] }
+		]
+		});
+
+		// 📍 Comunas Ecobikes
+		const comunasDisponibles = [
+		{ nombre: "Providencia", lat: -33.4262, lng: -70.6090 },
+		{ nombre: "Las Condes", lat: -33.4085, lng: -70.5670 },
+		{ nombre: "Ñuñoa", lat: -33.4569, lng: -70.5921 },
+		{ nombre: "La Reina", lat: -33.4523, lng: -70.5400 },
+		{ nombre: "Peñalolén", lat: -33.4870, lng: -70.5450 },
+		{ nombre: "Vitacura", lat: -33.3847, lng: -70.5690 },
+		{ nombre: "Lo Barnechea", lat: -33.3490, lng: -70.5170 },
+		{ nombre: "Santiago", lat: -33.4500, lng: -70.6667 },
+		{ nombre: "La Florida", lat: -33.5520, lng: -70.5980 },
+		{ nombre: "Macul", lat: -33.4970, lng: -70.5660 },
+		{ nombre: "Recoleta", lat: -33.4080, lng: -70.6390 }
+		];
+
+		// 🟢 Icono circular Ecobikes (SVG con tu logo Base64)
+	
+	const iconoComuna = {
+	url: "assets/img/ecobikes-marker.png",
+	scaledSize: new google.maps.Size(54, 54), // tamaño del marcador
+
+	};
+
+
+
+		// 🚲 Crear marcadores
+		comunasDisponibles.forEach(c => {
+		new google.maps.Marker({
+			position: { lat: c.lat, lng: c.lng },
+			map: map,
+			title: c.nombre,
+			icon: iconoComuna
+		});
+		});
+
+	}
+
+	window.onload = initMap;
+	</script>
 
 <style>
 .faq-image-wrapper {
@@ -891,6 +1324,118 @@
   box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
 }
 
+.whatsapp-float {
+  position: fixed;
+  bottom: 22px;
+  right: 22px;
+  width: 60px;
+  height: 60px;
+  background-color: #25D366;
+  color: white;
+  font-size: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+  cursor: pointer;
+  transition: all .25s ease;
+}
 
+.whatsapp-float:hover {
+  transform: translateY(-5px) scale(1.08);
+  background-color: #20c158;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.28);
+}
 
-</style></body>
+.input-eco {
+  border-radius: 12px;
+  border: 1.5px solid #dedede;
+  padding: 12px 14px;
+  transition: all 0.3s;
+}
+
+.input-eco:focus {
+  border-color: #31862f;
+  box-shadow: 0 0 0 3px rgba(49,134,47,0.15);
+}
+
+.btn-eco {
+  background: #31862f;
+  color: white;
+  padding: 12px;
+  font-size: 17px;
+  border-radius: 12px;
+  border: none;
+  transition: all 0.3s;
+}
+
+.btn-eco:hover {
+  background: #2A6F29;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.18);
+}
+.faq-image-wrapper img {
+    transition: opacity 0.4s ease-in-out, transform 0.4s ease-in-out;
+  }
+  .faq-image-wrapper img.fade {
+    opacity: 0.4;
+    transform: scale(0.98);
+  }
+  .wizard-step {
+    display: none;
+}
+.wizard-step.active {
+    display: block;
+}
+
+.steps-indicator {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.step-circle {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: #ccc;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+}
+
+.step-circle.active {
+    background: #31862f;
+}
+
+.step-line {
+    width: 40px;
+    height: 3px;
+    background: #ccc;
+}
+
+.upload-icon {
+    border: 2px dashed #ccc;
+    border-radius: 12px;
+    padding: 20px;
+    display: block;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.upload-icon:hover {
+    border-color: #31862f;
+    background: #f7fff7;
+}
+
+.upload-icon input {
+    display: none;
+}
+
+</style>
+
+</body>
